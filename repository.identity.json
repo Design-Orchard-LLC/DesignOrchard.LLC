@@ -1,0 +1,24 @@
+{
+  "object_id": "repository.design_orchard_llc",
+  "canonical_name": "DesignOrchard.LLC",
+  "type": "git_repository",
+  "primary_branch": "Design Orchard",
+  "owner": "Design Orchard LLC",
+  "authority": "Design Orchard LLC",
+  "operator": "Design Orchard",
+  "source_root": "~/DesignOrchard",
+  "github_owner": "Design-Orchard-LLC",
+  "github_repository": "DesignOrchard.LLC",
+  "github_identity": "Design-Orchard-LLC/DesignOrchard.LLC",
+  "relationship": {
+    "belongs_to": "Design Orchard",
+    "owned_by": "Design Orchard LLC"
+  },
+  "lifecycle_state": "Registered",
+  "validation_state": "Registered",
+  "operational_state": "not_initialized",
+  "public_private_state": "private_until_explicitly_published",
+  "provenance": {
+    "alphabet_sha256": "d05ab5f00e3d1135aa6975e685d93b1a4fdaecd3b667f6c3dae67f7490f48eea"
+  }
+}
