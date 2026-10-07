@@ -14,11 +14,29 @@
     "belongs_to": "Design Orchard",
     "owned_by": "Design Orchard LLC"
   },
-  "lifecycle_state": "Registered",
-  "validation_state": "Registered",
-  "operational_state": "not_initialized",
-  "public_private_state": "private_until_explicitly_published",
+  "lifecycle_state": "Active",
+  "validation_state": "Validated",
+  "operational_state": "active",
+  "public_private_state": "private",
   "provenance": {
-    "alphabet_sha256": "d05ab5f00e3d1135aa6975e685d93b1a4fdaecd3b667f6c3dae67f7490f48eea"
+    "alphabet_sha256": "d05ab5f00e3d1135aa6975e685d93b1a4fdaecd3b667f6c3dae67f7490f48eea",
+    "genesis_commit": "7793f48a99c3f2b63ecd0c586d9f4c06bd174221",
+    "remote_validation": {
+      "local_head_matches_remote_head": true,
+      "local_ahead": 0,
+      "local_behind": 0,
+      "github_api_validated": true
+    }
+  },
+  "git": {
+    "branch": "main",
+    "upstream": "origin/main",
+    "remote": "git@github-designorchard:Design-Orchard-LLC/DesignOrchard.LLC.git",
+    "genesis_commit": "7793f48a99c3f2b63ecd0c586d9f4c06bd174221"
+  },
+  "github": {
+    "identity": "Design-Orchard-LLC/DesignOrchard.LLC",
+    "visibility": "PRIVATE",
+    "default_branch": "main"
   }
 }
